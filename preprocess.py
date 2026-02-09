@@ -34,7 +34,7 @@ for col in numeric_cols:
     plt.title(f'{col} vs Churn')
     plt.show()
 
-df['Churn'] = df['Churn'].map({'Yes':1,'No':2})
+df['Churn'] = df['Churn'].map({'Yes':1,'No':0})
 
 #Encode cat cols
 cat_cols = df.select_dtypes(include=['object']).columns.tolist()
